@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { VisitsData } from "@/lib/types";
 import { indexVisits } from "@/lib/stats";
 import { assignSlots, COMPARE_COLORS, COMPARE_MAX } from "@/lib/colors";
@@ -67,53 +67,65 @@ export default function TravelApp({ data }: { data: VisitsData }) {
     return () => window.removeEventListener("keydown", onKey);
   }, [focus]);
 
-  const flyTo = (keys: string[]) => setFocus({ keys, fly: true });
+  const mapRef = useRef<HTMLElement>(null);
+  const flyTo = (keys: string[]) => {
+    setFocus({ keys, fly: true });
+    // On phones the map sits above the search box and lists: bring it into view.
+    if (window.matchMedia("(max-width: 1023px)").matches) mapRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   return (
-    <div className="flex h-full flex-col lg:flex-row">
-      <aside className="flex w-full shrink-0 flex-col gap-5 overflow-y-auto border-hairline bg-surface p-5 lg:h-full lg:w-[360px] lg:border-r">
-        <header className="flex items-center gap-2.5">
-          {/* Same globe as the browser tab icon (app/icon.svg); a plain <img> because the static export can't optimize images. */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`} alt="" width={32} height={32} className="shrink-0" />
-          <h1 className="text-xl font-semibold">Sandridge Travel Map</h1>
-        </header>
+    // Desktop: sidebar on the left, map on the right.
+    // Phones: the sidebar's two halves become separate blocks (display: contents) so the
+    // map can sit between them: title and names, then the map, then search and counts.
+    <div className="flex min-h-full flex-col bg-surface lg:h-full lg:flex-row">
+      <aside className="contents lg:flex lg:h-full lg:w-[360px] lg:shrink-0 lg:flex-col lg:gap-5 lg:overflow-y-auto lg:border-r lg:border-hairline lg:p-5">
+        <div className="order-1 flex flex-col gap-5 p-5 pb-4 lg:p-0">
+          <header className="flex items-center gap-2.5">
+            {/* Same globe as the browser tab icon (app/icon.svg); a plain <img> because the static export can't optimize images. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`} alt="" width={32} height={32} className="shrink-0" />
+            <h1 className="text-xl font-semibold">Sandridge Travel Map</h1>
+          </header>
 
-        <PeoplePicker
-          people={data.people}
-          selected={ordered}
-          index={index}
-          colors={colors}
-          max={colors ? COMPARE_MAX : undefined}
-          onChange={setSelected}
-        />
+          <PeoplePicker
+            people={data.people}
+            selected={ordered}
+            index={index}
+            colors={colors}
+            max={colors ? COMPARE_MAX : undefined}
+            onChange={setSelected}
+          />
 
-        <div className="-mt-2 flex flex-col gap-1">
-          <label
-            className={`flex items-center gap-2 text-sm ${canCompare ? "" : "cursor-not-allowed text-ink-2"}`}
-            title={canCompare ? undefined : "Select two people to compare"}
-          >
-            <input type="checkbox" checked={!!colors} disabled={!canCompare} onChange={(e) => setCompare(e.target.checked)} />
-            Compare two people
-          </label>
-          {!canCompare && (
-            <p className="pl-6 text-xs text-ink-2">Select two people to compare them.</p>
-          )}
+          <div className="-mt-2 flex flex-col gap-1">
+            <label
+              className={`flex items-center gap-2 text-sm ${canCompare ? "" : "cursor-not-allowed text-ink-2"}`}
+              title={canCompare ? undefined : "Select two people to compare"}
+            >
+              <input type="checkbox" checked={!!colors} disabled={!canCompare} onChange={(e) => setCompare(e.target.checked)} />
+              Compare two people
+            </label>
+            {!canCompare && (
+              <p className="pl-6 text-xs text-ink-2">Select two people to compare them.</p>
+            )}
+          </div>
         </div>
 
-        <PlaceSearch onPick={flyTo} />
+        <div className="order-3 flex flex-col gap-5 p-5 pt-4 lg:p-0">
+          <PlaceSearch onPick={flyTo} />
 
-        <StatsPanel
-          index={index}
-          people={data.people}
-          selected={ordered}
-          colors={colors}
-          onFocus={flyTo}
-          onShowOnly={(p) => setSelected([p])}
-        />
+          <StatsPanel
+            index={index}
+            people={data.people}
+            selected={ordered}
+            colors={colors}
+            onFocus={flyTo}
+            onShowOnly={(p) => setSelected([p])}
+          />
+        </div>
       </aside>
 
-      <main className="relative min-h-[60vh] flex-1">
+      <main ref={mapRef} className="relative order-2 h-[max(320px,70vw)] shrink-0 border-y border-hairline lg:h-auto lg:flex-1 lg:border-0">
         <TravelMap
           index={index}
           selected={ordered}
