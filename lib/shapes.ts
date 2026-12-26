@@ -104,10 +104,7 @@ const SPLIT: ShapeDef[] = [
   { feature: "Malaysia", entries: ["Malaysia"] },
   // United Kingdom
   { feature: "United Kingdom", bbox: [[-8.3, 53.9, -5.3, 55.4]], entries: ["Northern Ireland"] },
-  { feature: "United Kingdom", bbox: [[-2, 59.8, 0, 61]], entries: ["Shetland Islands"] },
   { feature: "United Kingdom", entries: ["England", "Scotland", "Wales"] },
-  { feature: "Guernsey", bbox: [[-2.3, 49.65, -2.1, 49.8]], entries: ["Alderney"] },
-  { feature: "Guernsey", bbox: [[-2.4, 49.4, -2.33, 49.46]], entries: ["Sark"] },
   { feature: "Guernsey", entries: ["Guernsey"] },
   // Spain & Portugal
   { feature: "Spain", bbox: [[-18.5, 27, -13, 29.5]], entries: ["Canary Islands"] },

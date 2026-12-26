@@ -14,6 +14,8 @@ const out = `${root}/data/visits.json`;
 const norm = (s) => String(s).replace(/\s+/g, " ").trim();
 // Misspelled row names seen in spreadsheet revisions → the key used in lib/entries.ts.
 const ALIASES = { Liectenstein: "Liechtenstein" };
+// Spreadsheet rows we don't count as separate places.
+const EXCLUDED = new Set(["Alderney", "Sark", "Shetland Islands"]);
 
 const wb = XLSX.read(readFileSync(src));
 const sheet = wb.Sheets[wb.SheetNames[0]];
@@ -28,7 +30,7 @@ const duplicates = [];
 for (const row of body) {
   const name = norm(row[0]);
   const key = ALIASES[name] ?? name;
-  if (!key) continue;
+  if (!key || EXCLUDED.has(key)) continue;
   if (key.toUpperCase() === "TOTALS") {
     totalsRow = row;
     continue;
