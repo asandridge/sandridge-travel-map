@@ -15,7 +15,6 @@
   "Mary",
   "Jerry",
   "Ryan",
-  "Mandy",
   "Reed"
  ],
  "entries": [
@@ -192,7 +191,6 @@
     "Valerie",
     "Alan",
     "Mary",
-    "Mandy",
     "Reed"
    ]
   },
@@ -369,7 +367,6 @@
     "Mary",
     "Jerry",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -444,8 +441,7 @@
     "Kay",
     "Cheryl",
     "Haeworth",
-    "Alan",
-    "Mandy"
+    "Alan"
    ]
   },
   {
@@ -485,7 +481,6 @@
     "Cheryl",
     "Haeworth",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -571,7 +566,6 @@
     "Haeworth",
     "Valerie",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -639,7 +633,6 @@
     "Alan",
     "Mary",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -688,9 +681,7 @@
   },
   {
    "key": "Fiji",
-   "visitedBy": [
-    "Mandy"
-   ]
+   "visitedBy": []
   },
   {
    "key": "Finland",
@@ -726,7 +717,6 @@
     "Alan",
     "Mary",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -782,7 +772,6 @@
     "Alan",
     "Mary",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -948,8 +937,7 @@
    "key": "India",
    "visitedBy": [
     "Kay",
-    "Cheryl",
-    "Mandy"
+    "Cheryl"
    ]
   },
   {
@@ -1026,7 +1014,6 @@
     "Haeworth",
     "Jerry",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -1065,7 +1052,6 @@
     "Haeworth",
     "Valerie",
     "Mary",
-    "Mandy",
     "Reed"
    ]
   },
@@ -1163,9 +1149,7 @@
   },
   {
    "key": "Kiribati",
-   "visitedBy": [
-    "Mandy"
-   ]
+   "visitedBy": []
   },
   {
    "key": "Kiribati (Line~Phoenix Islands)",
@@ -1339,8 +1323,7 @@
   {
    "key": "Marshall Islands",
    "visitedBy": [
-    "Ted",
-    "Mandy"
+    "Ted"
    ]
   },
   {
@@ -1385,7 +1368,6 @@
     "Mary",
     "Jerry",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -1410,8 +1392,7 @@
     "Ted",
     "Kay",
     "Cheryl",
-    "Haeworth",
-    "Mandy"
+    "Haeworth"
    ]
   },
   {
@@ -1505,8 +1486,7 @@
   {
    "key": "New Zealand (Auckland)",
    "visitedBy": [
-    "Haeworth",
-    "Mandy"
+    "Haeworth"
    ]
   },
   {
@@ -1705,7 +1685,6 @@
     "London",
     "Haeworth",
     "Valerie",
-    "Mandy",
     "Reed"
    ]
   },
@@ -1807,8 +1786,7 @@
     "Valerie",
     "Alan",
     "Mary",
-    "Ryan",
-    "Mandy"
+    "Ryan"
    ]
   },
   {
@@ -1975,8 +1953,7 @@
     "Stacey",
     "Ted",
     "Kay",
-    "Haeworth",
-    "Mandy"
+    "Haeworth"
    ]
   },
   {
@@ -1986,8 +1963,7 @@
     "Stacey",
     "Ted",
     "Kay",
-    "Haeworth",
-    "Mandy"
+    "Haeworth"
    ]
   },
   {
@@ -2038,7 +2014,6 @@
     "Haeworth",
     "Mary",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -2093,8 +2068,7 @@
     "Doug",
     "Stacey",
     "Kay",
-    "Haeworth",
-    "Mandy"
+    "Haeworth"
    ]
   },
   {
@@ -2285,7 +2259,6 @@
     "Mary",
     "Jerry",
     "Ryan",
-    "Mandy",
     "Reed"
    ]
   },
@@ -2303,8 +2276,7 @@
     "Haeworth",
     "Valerie",
     "Alan",
-    "Mary",
-    "Mandy"
+    "Mary"
    ]
   },
   {
@@ -2320,8 +2292,7 @@
     "Cheryl",
     "Haeworth",
     "Alan",
-    "Jerry",
-    "Mandy"
+    "Jerry"
    ]
   },
   {
@@ -2340,8 +2311,7 @@
     "Cheryl",
     "Haeworth",
     "Valerie",
-    "Mary",
-    "Mandy"
+    "Mary"
    ]
   },
   {
@@ -2366,8 +2336,7 @@
   {
    "key": "Vietnam",
    "visitedBy": [
-    "Chelsea",
-    "Mandy"
+    "Chelsea"
    ]
   },
   {

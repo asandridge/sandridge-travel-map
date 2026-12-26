@@ -16,6 +16,8 @@ const norm = (s) => String(s).replace(/\s+/g, " ").trim();
 const ALIASES = { Liectenstein: "Liechtenstein" };
 // Spreadsheet rows we don't count as separate places.
 const EXCLUDED = new Set(["Alderney", "Sark", "Shetland Islands"]);
+// Spreadsheet columns (people) we leave out of the map.
+const EXCLUDED_PEOPLE = new Set(["Mandy"]);
 
 const wb = XLSX.read(readFileSync(src));
 const sheet = wb.Sheets[wb.SheetNames[0]];
@@ -53,19 +55,21 @@ if (unmapped.length) {
 const stale = Object.keys(ENTRIES).filter((k) => !visits.has(k));
 if (stale.length) console.warn(`lib/entries.ts has rows no longer in the spreadsheet: ${stale.join(", ")}`);
 
+const included = people.filter((p) => !EXCLUDED_PEOPLE.has(p));
 const data = {
-  people,
-  entries: [...visits].map(([key, who]) => ({ key, visitedBy: people.filter((p) => who.has(p)) })),
+  people: included,
+  entries: [...visits].map(([key, who]) => ({ key, visitedBy: included.filter((p) => who.has(p)) })),
   importedAt: new Date().toISOString(),
   source: basename(src),
 };
 writeFileSync(out, JSON.stringify(data, null, 1) + "\n");
 
-console.log(`Wrote ${out}: ${data.entries.length} rows × ${people.length} people`);
+console.log(`Wrote ${out}: ${data.entries.length} rows × ${included.length} people`);
 if (duplicates.length) console.log(`Merged duplicate rows: ${duplicates.join(", ")}`);
 
 console.log("\nPerson        CC (ours)  TOTALS row  Real countries");
 people.forEach((p, i) => {
+  if (EXCLUDED_PEOPLE.has(p)) return;
   const keys = data.entries.filter((e) => e.visitedBy.includes(p)).map((e) => e.key);
   const real = new Set(keys.map((k) => ENTRIES[k].country).filter(Boolean)).size;
   const sheetTotal = totalsRow?.[i + 1];
