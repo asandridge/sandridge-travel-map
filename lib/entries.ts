@@ -240,7 +240,6 @@ export const ENTRIES: Record<string, EntryInfo> = {
   "Pitcairn Island (British)": { label: "Pitcairn Islands", country: null },
   "Poland": { label: "Poland", country: "POL" },
   "Portugal": { label: "Portugal", country: "PRT" },
-  "Portugal (Azores Islands)": { label: "Azores (Portugal row)", country: "PRT", point: [-25.6, 37.8] },
   "Portugal (Madeira)": { label: "Madeira", country: "PRT" },
   "Puerto Rico": { label: "Puerto Rico", country: null },
   "Qatar": { label: "Qatar", country: "QAT" },

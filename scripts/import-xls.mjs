@@ -13,7 +13,7 @@ const out = `${root}/data/visits.json`;
 
 const norm = (s) => String(s).replace(/\s+/g, " ").trim();
 // Misspelled row names seen in spreadsheet revisions → the key used in lib/entries.ts.
-const ALIASES = { Liectenstein: "Liechtenstein" };
+const ALIASES = { Liectenstein: "Liechtenstein", "Portugal (Azores Islands)": "Azores" };
 // Spreadsheet rows we don't count as separate places.
 const EXCLUDED = new Set(["Alderney", "Sark", "Shetland Islands"]);
 // Spreadsheet columns (people) we leave out of the map.

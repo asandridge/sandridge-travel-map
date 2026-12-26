@@ -111,7 +111,7 @@ const SPLIT: ShapeDef[] = [
   { feature: "Spain", bbox: [[1, 38.5, 4.5, 40.2]], entries: ["Spain (Mallorca/Minorca)"] },
   { feature: "Spain", entries: ["Spain"] },
   { feature: "Portugal", bbox: [[-17.5, 32.3, -16, 33.2]], entries: ["Portugal (Madeira)"] },
-  { feature: "Portugal", bbox: [[-31.5, 36.5, -24.5, 40]], entries: ["Azores", "Portugal (Azores Islands)"] },
+  { feature: "Portugal", bbox: [[-31.5, 36.5, -24.5, 40]], entries: ["Azores"] },
   { feature: "Portugal", entries: ["Portugal"] },
   // Italy & Greece
   { feature: "Italy", bbox: [[12, 36.5, 15.7, 38.4]], entries: ["Italy (Sicily)"] },
