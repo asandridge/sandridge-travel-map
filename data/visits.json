@@ -203,6 +203,8 @@
   {
    "key": "Bahrain",
    "visitedBy": [
+    "Doug",
+    "Chelsea",
     "Ted"
    ]
   },
@@ -588,7 +590,9 @@
   },
   {
    "key": "Dominican Republic",
-   "visitedBy": []
+   "visitedBy": [
+    "Chelsea"
+   ]
   },
   {
    "key": "Ecuador",
@@ -665,6 +669,7 @@
     "Stacey",
     "Chelsea",
     "Alex",
+    "Kay",
     "Reed"
    ]
   },
@@ -698,6 +703,7 @@
     "Chelsea",
     "Alex",
     "Ted",
+    "Kay",
     "Haeworth",
     "Ryan",
     "Reed"
@@ -809,6 +815,7 @@
    "visitedBy": [
     "Doug",
     "Stacey",
+    "Chelsea",
     "Ted",
     "Kay",
     "Cheryl",
@@ -828,7 +835,9 @@
   },
   {
    "key": "Greenland",
-   "visitedBy": []
+   "visitedBy": [
+    "Doug"
+   ]
   },
   {
    "key": "Grenada",
@@ -1054,6 +1063,7 @@
     "Alex",
     "Ted",
     "Kay",
+    "London",
     "Cheryl",
     "Haeworth",
     "Valerie",
@@ -1187,6 +1197,7 @@
   {
    "key": "Kuwait",
    "visitedBy": [
+    "Doug",
     "Ted",
     "Haeworth"
    ]
@@ -1205,7 +1216,8 @@
     "Doug",
     "Stacey",
     "Chelsea",
-    "Alex"
+    "Alex",
+    "Kay"
    ]
   },
   {
@@ -1251,7 +1263,8 @@
     "Doug",
     "Stacey",
     "Chelsea",
-    "Alex"
+    "Alex",
+    "Kay"
    ]
   },
   {
@@ -1655,8 +1668,8 @@
     "Doug",
     "Stacey",
     "Chelsea",
-    "Brionna",
-    "Alex"
+    "Alex",
+    "Kay"
    ]
   },
   {
@@ -1702,6 +1715,8 @@
   {
    "key": "Qatar",
    "visitedBy": [
+    "Doug",
+    "Chelsea",
     "Ted"
    ]
   },
@@ -1778,6 +1793,8 @@
   {
    "key": "Saudi Arabia",
    "visitedBy": [
+    "Doug",
+    "Chelsea",
     "Ted",
     "Alan"
    ]
@@ -1848,6 +1865,7 @@
   {
    "key": "Slovenia",
    "visitedBy": [
+    "Chelsea",
     "Haeworth"
    ]
   },
@@ -1903,6 +1921,7 @@
     "Alex",
     "Ted",
     "Kay",
+    "London",
     "Cheryl",
     "Haeworth",
     "Valerie",
@@ -2138,6 +2157,7 @@
   {
    "key": "Turkey (Asia)",
    "visitedBy": [
+    "Chelsea",
     "Ted",
     "Kay",
     "Haeworth"
@@ -2357,6 +2377,7 @@
   {
    "key": "Vietnam",
    "visitedBy": [
+    "Chelsea",
     "Mandy"
    ]
   },
@@ -2427,6 +2448,6 @@
    ]
   }
  ],
- "importedAt": "2026-12-26T16:34:00.423Z",
+ "importedAt": "2026-12-26T19:37:02.808Z",
  "source": "century-club.xls"
 }

@@ -12,6 +12,8 @@ const src = resolve(process.argv[2] ?? `${root}/data/source/century-club.xls`);
 const out = `${root}/data/visits.json`;
 
 const norm = (s) => String(s).replace(/\s+/g, " ").trim();
+// Misspelled row names seen in spreadsheet revisions → the key used in lib/entries.ts.
+const ALIASES = { Liectenstein: "Liechtenstein" };
 
 const wb = XLSX.read(readFileSync(src));
 const sheet = wb.Sheets[wb.SheetNames[0]];
@@ -24,7 +26,8 @@ const visits = new Map(); // key -> Set(person)
 let totalsRow = null;
 const duplicates = [];
 for (const row of body) {
-  const key = norm(row[0]);
+  const name = norm(row[0]);
+  const key = ALIASES[name] ?? name;
   if (!key) continue;
   if (key.toUpperCase() === "TOTALS") {
     totalsRow = row;
