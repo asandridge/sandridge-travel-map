@@ -120,13 +120,8 @@ export default function StatsPanel({
                 </tr>
               </>
             )}
-            <tr className="text-ink-2">
-              <td className="pt-1">Whole family</td>
-              <td className="pt-1 text-right">{family.centuryClub}</td>
-              <td className="pt-1 text-right">{family.real}</td>
-            </tr>
             <tr className="text-xs font-normal text-ink-2">
-              <td>Out of</td>
+              <td>Total</td>
               <td className="text-right">{totalCC}</td>
               <td className="text-right">{TOTAL_UN}</td>
             </tr>
