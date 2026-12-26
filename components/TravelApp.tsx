@@ -72,7 +72,10 @@ export default function TravelApp({ data }: { data: VisitsData }) {
   return (
     <div className="flex h-full flex-col lg:flex-row">
       <aside className="flex w-full shrink-0 flex-col gap-5 overflow-y-auto border-hairline bg-surface p-5 lg:h-full lg:w-[360px] lg:border-r">
-        <header>
+        <header className="flex items-center gap-2.5">
+          {/* Same globe as the browser tab icon (app/icon.svg); a plain <img> because the static export can't optimize images. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`} alt="" width={32} height={32} className="shrink-0" />
           <h1 className="text-xl font-semibold">Sandridge Travel Map</h1>
         </header>
 
