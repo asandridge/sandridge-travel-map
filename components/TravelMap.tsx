@@ -49,7 +49,7 @@ export default function TravelMap({
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
 
   useEffect(() => {
-    fetch("/map-geometry")
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/map-geometry.json`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then(setGeo)
       .catch((e) => setError(String(e)));

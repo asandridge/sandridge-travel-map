@@ -39,7 +39,7 @@ To change how a row counts, edit its `country` in `lib/entries.ts`.
 | `lib/shapes.ts` | which map outline (or part of one, split by bounding box) shows which rows |
 | `lib/un-countries.ts` | the 195 countries |
 | `lib/stats.ts` | counting functions |
-| `lib/geo.ts` | builds the projected SVG paths; served once, prerendered, at `/map-geometry` |
+| `lib/geo.ts` | builds the projected SVG paths; written once at build time to `/map-geometry.json` |
 | `components/` | the UI (`TravelApp` holds the state) |
 
 Map outlines come from Natural Earth via [`world-atlas`](https://github.com/topojson/world-atlas) (50m).
