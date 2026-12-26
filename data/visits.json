@@ -1,0 +1,2428 @@
+{
+ "people": [
+  "Doug",
+  "Stacey",
+  "Chelsea",
+  "Brionna",
+  "Alex",
+  "Ted",
+  "Kay",
+  "London",
+  "Cheryl",
+  "Haeworth",
+  "Valerie",
+  "Alan",
+  "Mary",
+  "Jerry",
+  "Ryan",
+  "Mandy",
+  "Reed"
+ ],
+ "entries": [
+  {
+   "key": "Abkhazia",
+   "visitedBy": []
+  },
+  {
+   "key": "Afghanistan",
+   "visitedBy": []
+  },
+  {
+   "key": "Armenia",
+   "visitedBy": []
+  },
+  {
+   "key": "Azerbaijan",
+   "visitedBy": []
+  },
+  {
+   "key": "Albania",
+   "visitedBy": []
+  },
+  {
+   "key": "Alderney",
+   "visitedBy": []
+  },
+  {
+   "key": "Algeria",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Andora",
+   "visitedBy": [
+    "Brionna",
+    "Kay",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Angola",
+   "visitedBy": []
+  },
+  {
+   "key": "Angola (Cabinda)",
+   "visitedBy": []
+  },
+  {
+   "key": "Anguila",
+   "visitedBy": [
+    "Ted",
+    "Kay"
+   ]
+  },
+  {
+   "key": "Antartica (Argentinan)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antartica (Australian)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antartica (Chilean)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antartica (Falklands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antartica (French)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antartica (Norwegian)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antartica (New Zealand)",
+   "visitedBy": []
+  },
+  {
+   "key": "Antigua",
+   "visitedBy": [
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Argentina",
+   "visitedBy": [
+    "Chelsea",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Aruba",
+   "visitedBy": [
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Ascension Island",
+   "visitedBy": []
+  },
+  {
+   "key": "Australia",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Australia (Christmas Island)",
+   "visitedBy": []
+  },
+  {
+   "key": "Australia (Lord Howe Island)",
+   "visitedBy": []
+  },
+  {
+   "key": "Australia (Norfolk Island)",
+   "visitedBy": []
+  },
+  {
+   "key": "Australia (Tasmania)",
+   "visitedBy": []
+  },
+  {
+   "key": "Austria",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "London",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Azores",
+   "visitedBy": []
+  },
+  {
+   "key": "Bahamas",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Bahrain",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Bangladesh",
+   "visitedBy": []
+  },
+  {
+   "key": "Barbados",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Belarus",
+   "visitedBy": []
+  },
+  {
+   "key": "Belguim",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Belize",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie"
+   ]
+  },
+  {
+   "key": "Benin",
+   "visitedBy": []
+  },
+  {
+   "key": "Bermuda",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Bhutan",
+   "visitedBy": []
+  },
+  {
+   "key": "Boliva",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Bonaire",
+   "visitedBy": [
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Bosnia-Herzegovina",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Botswana",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Brazil",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Jerry",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "British Indian Ocean Territory",
+   "visitedBy": []
+  },
+  {
+   "key": "Brunei",
+   "visitedBy": []
+  },
+  {
+   "key": "Bulgaria",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Burkina Faso",
+   "visitedBy": [
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Burundi",
+   "visitedBy": []
+  },
+  {
+   "key": "Cambodia",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Cameroon",
+   "visitedBy": [
+    "Ted",
+    "Cheryl",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Canada",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Jerry",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Canada (Prince Edward Island)",
+   "visitedBy": []
+  },
+  {
+   "key": "Canada (St. Pierre)",
+   "visitedBy": []
+  },
+  {
+   "key": "Canary Islands",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Cape Verde Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Cayman Islands",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Kay",
+    "London",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Central African Republic",
+   "visitedBy": []
+  },
+  {
+   "key": "Chad",
+   "visitedBy": []
+  },
+  {
+   "key": "Chile",
+   "visitedBy": [
+    "Doug",
+    "Chelsea",
+    "Brionna",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Chile (Easter Island)",
+   "visitedBy": []
+  },
+  {
+   "key": "Chile (Juan Fernandez Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "China",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Alan",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "China (Hainan Island)",
+   "visitedBy": []
+  },
+  {
+   "key": "Colombia",
+   "visitedBy": [
+    "Doug",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Comoro Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Congo",
+   "visitedBy": []
+  },
+  {
+   "key": "Cook Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Costa Rica",
+   "visitedBy": [
+    "Stacey",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Costa Rica (Cocos Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Crete",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Croatia",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Cuba",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Kay",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Curacao",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Cyprus, Turkish Federated St.",
+   "visitedBy": []
+  },
+  {
+   "key": "Cyprus Republic",
+   "visitedBy": [
+    "Ted",
+    "Kay"
+   ]
+  },
+  {
+   "key": "Czech Republic",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Denmark",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Djibouti",
+   "visitedBy": []
+  },
+  {
+   "key": "Dominica",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Dominican Republic",
+   "visitedBy": []
+  },
+  {
+   "key": "Ecuador",
+   "visitedBy": [
+    "Ted",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Ecuador (Galapagos Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Egypt (Africa)",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Egypt (Asia-Sinai Peninsula)",
+   "visitedBy": []
+  },
+  {
+   "key": "El Salvador",
+   "visitedBy": []
+  },
+  {
+   "key": "England",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "London",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Equatorial Guinea",
+   "visitedBy": [
+    "Alan"
+   ]
+  },
+  {
+   "key": "Equatorial Guinea (Bioko Island)",
+   "visitedBy": [
+    "Alan"
+   ]
+  },
+  {
+   "key": "Eritrea",
+   "visitedBy": []
+  },
+  {
+   "key": "Estonia",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Ethiopia",
+   "visitedBy": []
+  },
+  {
+   "key": "Falkland Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Faroe Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Fernando do Noronha",
+   "visitedBy": []
+  },
+  {
+   "key": "Fiji",
+   "visitedBy": [
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Finland",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex",
+    "Ted",
+    "Haeworth",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Finland (Aland Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "France",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "France (Corsica)",
+   "visitedBy": []
+  },
+  {
+   "key": "French Guiana",
+   "visitedBy": []
+  },
+  {
+   "key": "French Polynesia",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Gabon",
+   "visitedBy": []
+  },
+  {
+   "key": "Gambia",
+   "visitedBy": []
+  },
+  {
+   "key": "Georgia",
+   "visitedBy": []
+  },
+  {
+   "key": "Germany (East)",
+   "visitedBy": [
+    "Stacey",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Germany (West)",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "London",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Ghana",
+   "visitedBy": [
+    "Ted",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Gibralter",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Greece",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie"
+   ]
+  },
+  {
+   "key": "Greece (Rhodes)",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Valerie"
+   ]
+  },
+  {
+   "key": "Greenland",
+   "visitedBy": []
+  },
+  {
+   "key": "Grenada",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Guadelupe",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Guam",
+   "visitedBy": [
+    "Ted",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Guatemala",
+   "visitedBy": [
+    "Brionna",
+    "Ted",
+    "Haeworth",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Guernsey",
+   "visitedBy": [
+    "Doug",
+    "Kay",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Guinea",
+   "visitedBy": []
+  },
+  {
+   "key": "Guinea-Bissau",
+   "visitedBy": [
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Guyana (British Guiana)",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Haiti",
+   "visitedBy": []
+  },
+  {
+   "key": "Honduras",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Hong Kong",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Hungary",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Kay",
+    "London",
+    "Haeworth",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Iceland",
+   "visitedBy": [
+    "Doug",
+    "Chelsea",
+    "Brionna",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Mary",
+    "Reed"
+   ]
+  },
+  {
+   "key": "India",
+   "visitedBy": [
+    "Kay",
+    "Cheryl",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "India (Andaman-Nicobar Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "India (Kashmir)",
+   "visitedBy": []
+  },
+  {
+   "key": "India (Lakshadweep)",
+   "visitedBy": []
+  },
+  {
+   "key": "Indonesia (Bali/Lesser Sunda)",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Indonesia (Borneo/Kalimantan)",
+   "visitedBy": []
+  },
+  {
+   "key": "Indonesia (Irian Jaya)",
+   "visitedBy": []
+  },
+  {
+   "key": "Indonesia (Java)",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Indonesia (Moluccas)",
+   "visitedBy": []
+  },
+  {
+   "key": "Indonesia (Sulawesi)",
+   "visitedBy": []
+  },
+  {
+   "key": "Indonesia (Sumatra)",
+   "visitedBy": []
+  },
+  {
+   "key": "Ionian Islands (Corfu)",
+   "visitedBy": [
+    "Stacey"
+   ]
+  },
+  {
+   "key": "Iran",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Iraq",
+   "visitedBy": []
+  },
+  {
+   "key": "Ireland",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Jerry",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Isle of Man",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Kay",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Israel",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Italy",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Mary",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Italy (Lampedusa)",
+   "visitedBy": []
+  },
+  {
+   "key": "Italy (Sardinia)",
+   "visitedBy": []
+  },
+  {
+   "key": "Italy (Sicily)",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Kay",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Ivory Coast",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Jamaica",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "London",
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Japan",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Ryan"
+   ]
+  },
+  {
+   "key": "Japan (Ogasawara)",
+   "visitedBy": []
+  },
+  {
+   "key": "Japan (Ryukyu Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Jersey",
+   "visitedBy": [
+    "Doug",
+    "Kay",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Jordan",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Kazakhstan",
+   "visitedBy": []
+  },
+  {
+   "key": "Kenya",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Kiribati",
+   "visitedBy": [
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Kiribati (Line~Phoenix Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Korea (North)",
+   "visitedBy": []
+  },
+  {
+   "key": "Korea (South)",
+   "visitedBy": [
+    "Ted",
+    "Haeworth",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Kosovo",
+   "visitedBy": [
+    "Doug",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Kuwait",
+   "visitedBy": [
+    "Ted",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Kyrgyzstan",
+   "visitedBy": []
+  },
+  {
+   "key": "Laos",
+   "visitedBy": []
+  },
+  {
+   "key": "Latvia",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex"
+   ]
+  },
+  {
+   "key": "Lebanon",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Leeward Islands (Neth)",
+   "visitedBy": []
+  },
+  {
+   "key": "Lesotho",
+   "visitedBy": []
+  },
+  {
+   "key": "Liberia",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay"
+   ]
+  },
+  {
+   "key": "Libya",
+   "visitedBy": []
+  },
+  {
+   "key": "Liechtenstein",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Alex",
+    "Kay",
+    "Haeworth",
+    "Ryan"
+   ]
+  },
+  {
+   "key": "Lithuania",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex"
+   ]
+  },
+  {
+   "key": "Luxembourg",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Mary",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Macau",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Macedonia",
+   "visitedBy": [
+    "Doug",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Madagascar",
+   "visitedBy": []
+  },
+  {
+   "key": "Malawi",
+   "visitedBy": []
+  },
+  {
+   "key": "Malaysia",
+   "visitedBy": [
+    "Ted",
+    "Kay"
+   ]
+  },
+  {
+   "key": "Maldive Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Mali",
+   "visitedBy": [
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Malta",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Marquesas Islands",
+   "visitedBy": [
+    "Ted",
+    "Kay"
+   ]
+  },
+  {
+   "key": "Marshall Islands",
+   "visitedBy": [
+    "Ted",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Martinique",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Mauritania",
+   "visitedBy": [
+    "Doug"
+   ]
+  },
+  {
+   "key": "Mauritius",
+   "visitedBy": []
+  },
+  {
+   "key": "Mayotte (French)",
+   "visitedBy": []
+  },
+  {
+   "key": "Mexico",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "London",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Jerry",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Micronesia",
+   "visitedBy": []
+  },
+  {
+   "key": "Midway Island",
+   "visitedBy": []
+  },
+  {
+   "key": "Moldova",
+   "visitedBy": []
+  },
+  {
+   "key": "Monaco",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Brionna",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Mongolia",
+   "visitedBy": []
+  },
+  {
+   "key": "Monserrat",
+   "visitedBy": []
+  },
+  {
+   "key": "Montenegro",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Morroco",
+   "visitedBy": [
+    "Chelsea",
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Morroco, Spanish",
+   "visitedBy": []
+  },
+  {
+   "key": "Mozambique",
+   "visitedBy": []
+  },
+  {
+   "key": "Myanmar",
+   "visitedBy": []
+  },
+  {
+   "key": "Nakhichevan",
+   "visitedBy": []
+  },
+  {
+   "key": "Namibia",
+   "visitedBy": []
+  },
+  {
+   "key": "Nauru",
+   "visitedBy": []
+  },
+  {
+   "key": "Nepal",
+   "visitedBy": [
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Netherlands",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Nevis",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "New Caledonia (French)",
+   "visitedBy": []
+  },
+  {
+   "key": "New Zealand (Auckland)",
+   "visitedBy": [
+    "Haeworth",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "New Zealand (Chatham Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "New Zealand (Tokelau Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Nicaragua",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Niger",
+   "visitedBy": []
+  },
+  {
+   "key": "Nigeria",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Niue",
+   "visitedBy": []
+  },
+  {
+   "key": "Northern Ireland",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Jerry",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Northern Marianas",
+   "visitedBy": []
+  },
+  {
+   "key": "Norway",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Norway (Spitzbergen)",
+   "visitedBy": [
+    "Haeworth",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Oman",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "Pakistan",
+   "visitedBy": []
+  },
+  {
+   "key": "Palau Republic",
+   "visitedBy": []
+  },
+  {
+   "key": "Palestine",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Panama",
+   "visitedBy": [
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Papau New Guinea",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Papau New Guinea (Bismark Archip)",
+   "visitedBy": []
+  },
+  {
+   "key": "Paraguay",
+   "visitedBy": [
+    "Ted",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Peru",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Philippines",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Pitcairn Island (British)",
+   "visitedBy": []
+  },
+  {
+   "key": "Poland",
+   "visitedBy": [
+    "Alex"
+   ]
+  },
+  {
+   "key": "Portugal",
+   "visitedBy": [
+    "Doug",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Mary",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Portugal (Azores Islands)",
+   "visitedBy": []
+  },
+  {
+   "key": "Portugal (Madeira)",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Puerto Rico",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "London",
+    "Haeworth",
+    "Valerie",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Qatar",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Reunion Island (French)",
+   "visitedBy": []
+  },
+  {
+   "key": "Rodrigues Island",
+   "visitedBy": []
+  },
+  {
+   "key": "Romania",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Russia (Europe)",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Russia (Kaliningrad)",
+   "visitedBy": []
+  },
+  {
+   "key": "Russia (Siberia/Asia)",
+   "visitedBy": []
+  },
+  {
+   "key": "Rwanda",
+   "visitedBy": []
+  },
+  {
+   "key": "Saba & Sint Eustatius",
+   "visitedBy": []
+  },
+  {
+   "key": "Sabah (North Borneo)",
+   "visitedBy": []
+  },
+  {
+   "key": "San Andres",
+   "visitedBy": []
+  },
+  {
+   "key": "San Marino",
+   "visitedBy": [
+    "Cheryl",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Sao Tome",
+   "visitedBy": []
+  },
+  {
+   "key": "Sarawak",
+   "visitedBy": []
+  },
+  {
+   "key": "Sark",
+   "visitedBy": []
+  },
+  {
+   "key": "Saudi Arabia",
+   "visitedBy": [
+    "Ted",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Scotland",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Senegal",
+   "visitedBy": [
+    "Doug",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Serbia",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Seychelles",
+   "visitedBy": []
+  },
+  {
+   "key": "Seychelles (Zil Elwannyen Sesel)",
+   "visitedBy": []
+  },
+  {
+   "key": "Shetland Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Sierra Leone",
+   "visitedBy": []
+  },
+  {
+   "key": "Sikkim",
+   "visitedBy": []
+  },
+  {
+   "key": "Singapore",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Alan"
+   ]
+  },
+  {
+   "key": "Slovenia",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Slovokia",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Kay",
+    "London",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Solomon Islands",
+   "visitedBy": []
+  },
+  {
+   "key": "Somalia",
+   "visitedBy": []
+  },
+  {
+   "key": "Somaliland",
+   "visitedBy": []
+  },
+  {
+   "key": "Somoa",
+   "visitedBy": []
+  },
+  {
+   "key": "Somoa (American)",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "South Africa",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Spain",
+   "visitedBy": [
+    "Doug",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Mary",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Spain (Mallorca/Minorca)",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie"
+   ]
+  },
+  {
+   "key": "Sri Lanka (Ceylon)",
+   "visitedBy": []
+  },
+  {
+   "key": "Srpska",
+   "visitedBy": []
+  },
+  {
+   "key": "St. Andres",
+   "visitedBy": []
+  },
+  {
+   "key": "St. Barts",
+   "visitedBy": [
+    "Ted",
+    "Kay"
+   ]
+  },
+  {
+   "key": "St. Helena",
+   "visitedBy": []
+  },
+  {
+   "key": "St. Kitts",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "St. Lucia",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "St. Maarten",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "St. Martin",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Haeworth",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "St. Pierre",
+   "visitedBy": []
+  },
+  {
+   "key": "St. Vincent",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Kay",
+    "Haeworth",
+    "Valerie"
+   ]
+  },
+  {
+   "key": "Sudan",
+   "visitedBy": [
+    "Ted",
+    "Valerie",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Surinam (Netherlands Guiana)",
+   "visitedBy": [
+    "Reed"
+   ]
+  },
+  {
+   "key": "Swaziland",
+   "visitedBy": []
+  },
+  {
+   "key": "Sweden",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Mary",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Switzerland",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Syria",
+   "visitedBy": []
+  },
+  {
+   "key": "Taiwan",
+   "visitedBy": [
+    "Ted",
+    "Ryan"
+   ]
+  },
+  {
+   "key": "Tajikistan",
+   "visitedBy": []
+  },
+  {
+   "key": "Tanzania",
+   "visitedBy": [
+    "Haeworth",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Tanzania (Zanzibar)",
+   "visitedBy": []
+  },
+  {
+   "key": "Thailand",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Kay",
+    "Haeworth",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Tibet",
+   "visitedBy": [
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Timor Leste (East Timor)",
+   "visitedBy": []
+  },
+  {
+   "key": "Togo",
+   "visitedBy": [
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Tonga",
+   "visitedBy": []
+  },
+  {
+   "key": "Trans Dniester",
+   "visitedBy": []
+  },
+  {
+   "key": "Trinidad & Tobago",
+   "visitedBy": [
+    "Haeworth",
+    "Valerie",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Tristin da Cunha",
+   "visitedBy": []
+  },
+  {
+   "key": "Tunisia",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl"
+   ]
+  },
+  {
+   "key": "Turkey (Asia)",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Turkey (Europe)",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Turkmenistan",
+   "visitedBy": []
+  },
+  {
+   "key": "Turks & Caicos",
+   "visitedBy": [
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Tuvalu",
+   "visitedBy": []
+  },
+  {
+   "key": "Uganda",
+   "visitedBy": [
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary"
+   ]
+  },
+  {
+   "key": "Ukraine",
+   "visitedBy": []
+  },
+  {
+   "key": "Uraguay",
+   "visitedBy": [
+    "Ted",
+    "Ryan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "UAE ~ Abu Dhabi",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "UAE ~ Ajman",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "UAE ~ Dubai",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted"
+   ]
+  },
+  {
+   "key": "UAE ~ Fujeirah",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "UAE ~ Ras Al Khaimah",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "UAE ~ Sharjah",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "UAE ~ Umm Al Qaiwain",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex"
+   ]
+  },
+  {
+   "key": "USA",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "London",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Jerry",
+    "Ryan",
+    "Mandy",
+    "Reed"
+   ]
+  },
+  {
+   "key": "USA (Alaska)",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Alan",
+    "Mary",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "USA (Hawaii)",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Chelsea",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Alan",
+    "Jerry",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Uzbekistan",
+   "visitedBy": []
+  },
+  {
+   "key": "Vatican City",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Brionna",
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie",
+    "Mary",
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Vanuatu",
+   "visitedBy": []
+  },
+  {
+   "key": "Venezuela",
+   "visitedBy": [
+    "Alex",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Alan",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Venezuela (Nueva Esparta)",
+   "visitedBy": []
+  },
+  {
+   "key": "Vietnam",
+   "visitedBy": [
+    "Mandy"
+   ]
+  },
+  {
+   "key": "Virgin Islands (US)",
+   "visitedBy": [
+    "Doug",
+    "Stacey",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Valerie"
+   ]
+  },
+  {
+   "key": "Virgin Islands (British)",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth",
+    "Reed"
+   ]
+  },
+  {
+   "key": "Wake Island (US)",
+   "visitedBy": []
+  },
+  {
+   "key": "Wales",
+   "visitedBy": [
+    "Doug",
+    "Ted",
+    "Kay",
+    "Cheryl",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Wallis & Futuna Islands (French)",
+   "visitedBy": []
+  },
+  {
+   "key": "Western Sahara",
+   "visitedBy": []
+  },
+  {
+   "key": "Yemen",
+   "visitedBy": [
+    "Ted"
+   ]
+  },
+  {
+   "key": "Zambia",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  },
+  {
+   "key": "Zimbabwe",
+   "visitedBy": [
+    "Ted",
+    "Kay",
+    "Haeworth"
+   ]
+  }
+ ],
+ "importedAt": "2026-12-26T16:08:53.360Z",
+ "source": "century-club.xls"
+}
