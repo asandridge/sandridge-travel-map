@@ -1,8 +1,10 @@
 import type { NextConfig } from "next";
 
-// GitHub Pages serves this project at https://<user>.github.io/sandridge-travel-map/,
-// so production builds live under that path. `npm run dev` stays at the site root.
-const basePath = process.env.NODE_ENV === "production" ? "/sandridge-travel-map" : "";
+// GitHub Pages serves this project from the root of its custom domain
+// (https://travel.alexsandridge.com), so no base path is needed. If the site ever
+// moves back to https://<user>.github.io/sandridge-travel-map/, set this to
+// "/sandridge-travel-map" for production builds.
+const basePath = "";
 
 const nextConfig: NextConfig = {
   // Build a static site into ./out (no server needed). Static export doesn't support
