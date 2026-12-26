@@ -356,8 +356,8 @@
    "visitedBy": [
     "Doug",
     "Stacey",
-    "Alex",
     "Chelsea",
+    "Alex",
     "Ted",
     "Kay",
     "Cheryl",
@@ -375,7 +375,7 @@
    "visitedBy": []
   },
   {
-   "key": "Canada (St. Pierre)",
+   "key": "St. Pierre",
    "visitedBy": []
   },
   {
@@ -1912,10 +1912,6 @@
    "visitedBy": []
   },
   {
-   "key": "St. Andres",
-   "visitedBy": []
-  },
-  {
    "key": "St. Barts",
    "visitedBy": [
     "Ted",
@@ -1961,10 +1957,6 @@
     "Kay",
     "Haeworth"
    ]
-  },
-  {
-   "key": "St. Pierre",
-   "visitedBy": []
   },
   {
    "key": "St. Vincent",
@@ -2402,6 +2394,6 @@
    ]
   }
  ],
- "importedAt": "2026-12-26T19:37:02.808Z",
+ "importedAt": "2026-12-26T21:17:56.501Z",
  "source": "century-club.xls"
 }

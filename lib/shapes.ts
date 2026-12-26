@@ -157,7 +157,7 @@ const SPLIT: ShapeDef[] = [
   { feature: "Mauritius", entries: ["Mauritius"] },
   { feature: "Venezuela", bbox: [[-64.5, 10.8, -63.7, 11.2]], entries: ["Venezuela (Nueva Esparta)"] },
   { feature: "Venezuela", entries: ["Venezuela"] },
-  { feature: "Colombia", bbox: [[-82, 12, -81, 13.5]], entries: ["San Andres", "St. Andres"] },
+  { feature: "Colombia", bbox: [[-82, 12, -81, 13.5]], entries: ["San Andres"] },
   { feature: "Colombia", entries: ["Colombia"] },
   { feature: "Russia", bbox: [[19, 54, 23, 55.5]], entries: ["Russia (Kaliningrad)"] },
   { feature: "Russia", entries: ["Russia (Europe)", "Russia (Siberia/Asia)"] },
@@ -171,7 +171,7 @@ const SPLIT: ShapeDef[] = [
   { feature: "Germany", entries: ["Germany (West)", "Germany (East)"] },
   { feature: "Turkey", entries: ["Turkey (Asia)", "Turkey (Europe)"] },
   { feature: "St. Kitts and Nevis", entries: ["St. Kitts", "Nevis"] },
-  { feature: "St. Pierre and Miquelon", entries: ["St. Pierre", "Canada (St. Pierre)"] },
+  { feature: "St. Pierre and Miquelon", entries: ["St. Pierre"] },
   {
     feature: "United Arab Emirates",
     entries: ["UAE ~ Abu Dhabi", "UAE ~ Ajman", "UAE ~ Dubai", "UAE ~ Fujeirah", "UAE ~ Ras Al Khaimah", "UAE ~ Sharjah", "UAE ~ Umm Al Qaiwain"],

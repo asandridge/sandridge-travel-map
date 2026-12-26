@@ -13,9 +13,17 @@ const out = `${root}/data/visits.json`;
 
 const norm = (s) => String(s).replace(/\s+/g, " ").trim();
 // Misspelled row names seen in spreadsheet revisions → the key used in lib/entries.ts.
-const ALIASES = { Liectenstein: "Liechtenstein", "Portugal (Azores Islands)": "Azores" };
+// Also folds duplicate rows for the same place into one key.
+const ALIASES = {
+  Liectenstein: "Liechtenstein",
+  "Portugal (Azores Islands)": "Azores",
+  "Canada (St. Pierre)": "St. Pierre",
+  "St. Andres": "San Andres",
+};
 // Spreadsheet rows we don't count as separate places.
 const EXCLUDED = new Set(["Alderney", "Sark", "Shetland Islands"]);
+// Visits we add by hand because they aren't in the spreadsheet: key -> people.
+const EXTRA_VISITS = { Canada: ["Chelsea"] };
 // Spreadsheet columns (people) we leave out of the map.
 const EXCLUDED_PEOPLE = new Set(["Mandy"]);
 
@@ -44,6 +52,14 @@ for (const row of body) {
     if (v !== "" && v !== 0 && v != null) set.add(p);
   });
   visits.set(key, set);
+}
+
+for (const [key, who] of Object.entries(EXTRA_VISITS)) {
+  if (!visits.has(key)) throw new Error(`EXTRA_VISITS: no spreadsheet row ${JSON.stringify(key)}`);
+  for (const p of who) {
+    if (!people.includes(p)) throw new Error(`EXTRA_VISITS: no person ${JSON.stringify(p)}`);
+    visits.get(key).add(p);
+  }
 }
 
 const unmapped = [...visits.keys()].filter((k) => !ENTRIES[k]);
