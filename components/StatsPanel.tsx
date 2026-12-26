@@ -121,7 +121,7 @@ export default function StatsPanel({
               </>
             )}
             <tr className="text-xs font-normal text-ink-2">
-              <td>Total</td>
+              <td>Out of</td>
               <td className="text-right">{totalCC}</td>
               <td className="text-right">{TOTAL_UN}</td>
             </tr>
