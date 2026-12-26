@@ -89,3 +89,21 @@ describe("mapping data", () => {
     expect(unplacedEntries(buildMapGeometry())).toEqual([]);
   });
 });
+
+describe("compare colors", async () => {
+  const { assignSlots, COMPARE_MAX } = await import("./colors");
+  it("people keep their color while the other person changes", () => {
+    let s = assignSlots({}, ["A", "B"]);
+    expect(s).toEqual({ A: 0, B: 1 });
+    s = assignSlots(s, ["B"]); // A leaves: B stays red
+    expect(s).toEqual({ B: 1 });
+    s = assignSlots(s, ["B", "C"]); // C takes the free color
+    expect(s).toEqual({ B: 1, C: 0 });
+  });
+  it("narrowing from everyone leaves only slots that have colors", () => {
+    const all = assignSlots({}, ["A", "B", "C", "D", "E", "F"]);
+    const s = assignSlots(all, ["E", "F"]);
+    expect(Math.max(...Object.values(s))).toBeLessThan(COMPARE_MAX);
+    expect(new Set(Object.values(s)).size).toBe(2);
+  });
+});

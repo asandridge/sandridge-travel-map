@@ -186,8 +186,3 @@ export const SHAPES: ShapeDef[] = [
   ...Object.entries(SIMPLE).map(([feature, entry]) => ({ feature, entries: [entry] })),
 ];
 
-/** UN countries with an outline but no spreadsheet row (shown in "never visited" mode). */
-export const UNLISTED_UN_FEATURES: Record<string, string> = {
-  "S. Sudan": "SSD",
-  "Dem. Rep. Congo": "COD",
-};

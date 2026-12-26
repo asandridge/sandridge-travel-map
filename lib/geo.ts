@@ -4,7 +4,7 @@ import type { Feature, MultiPolygon, Polygon, Position } from "geojson";
 import type { GeometryCollection, Topology } from "topojson-specification";
 import world from "world-atlas/countries-50m.json";
 import { ENTRIES } from "./entries";
-import { SHAPES, UNLISTED_UN_FEATURES } from "./shapes";
+import { SHAPES } from "./shapes";
 import type { BBox } from "./types";
 
 export const MAP_WIDTH = 960;
@@ -14,8 +14,6 @@ export interface MapShape {
   id: string;
   /** Spreadsheet rows this outline represents (empty for unrelated land such as Antarctica). */
   entries: string[];
-  /** For UN countries with no spreadsheet row. */
-  unCountry?: string;
   d: string;
 }
 
@@ -43,7 +41,6 @@ const TINY_AREA = 12;
 export function buildMapGeometry(): MapGeometry {
   const topo = world as unknown as Topology<{ countries: GeometryCollection<{ name: string }> }>;
   const countries = feature(topo, topo.objects.countries).features as Feature<Polygon | MultiPolygon, { name: string }>[];
-  const byName = new Map(countries.map((f) => [f.properties.name, f]));
 
   const projection = geoEqualEarth().fitExtent(
     [[8, 8], [MAP_WIDTH - 8, MAP_HEIGHT - 8]],
@@ -102,7 +99,7 @@ export function buildMapGeometry(): MapGeometry {
   for (const [name, polys] of remaining) {
     if (polys.length === 0) continue;
     const d = path({ type: "MultiPolygon", coordinates: polys });
-    if (d) shapes.push({ id: `${name}#rest`, entries: [], unCountry: UNLISTED_UN_FEATURES[name], d });
+    if (d) shapes.push({ id: `${name}#rest`, entries: [], d });
   }
 
   for (const [key, info] of Object.entries(ENTRIES)) {
