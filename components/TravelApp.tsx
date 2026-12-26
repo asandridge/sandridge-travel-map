@@ -82,9 +82,9 @@ export default function TravelApp({ data }: { data: VisitsData }) {
       <aside className="contents lg:flex lg:h-full lg:w-[360px] lg:shrink-0 lg:flex-col lg:gap-5 lg:overflow-y-auto lg:border-r lg:border-hairline lg:p-5">
         <div className="order-1 flex flex-col gap-5 p-5 pb-4 lg:p-0">
           <header className="flex items-center gap-2.5">
-            {/* Same globe as the browser tab icon (app/icon.svg); a plain <img> because the static export can't optimize images. */}
+            {/* Clan Donnachaidh crest badge, the same file as the browser tab icon (app/icon.svg); a plain <img> because the static export can't optimize images. */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`} alt="" width={32} height={32} className="shrink-0" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`} alt="Clan Donnachaidh crest badge" width={36} height={36} className="shrink-0" />
             <h1 className="text-xl font-semibold">Sandridge Travel Map</h1>
           </header>
 
